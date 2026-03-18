@@ -1,0 +1,23 @@
+# Ignore everything
+*
+
+# But not these folders and their contents
+!eval_configs/
+!eval_configs/**
+!harmful_corpus/
+!harmful_corpus/**
+!minigpt4/
+!minigpt4/**
+
+# Allow .gitignore itself
+!.gitignore
+
+# Allow README.md
+!README.md
+
+# But ignore __pycache__ directories even in allowed folders
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
